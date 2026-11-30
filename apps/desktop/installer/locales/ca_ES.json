@@ -1,0 +1,41 @@
+{
+  "nsisLanguage": "CATALAN",
+  "strings": {
+    "INSTALLER_UPDATE_WAIT": "S'està instal·lant l'actualització. L'aplicació es reiniciarà automàticament quan l'actualització s'hagi completat.",
+    "INSTALLER_INSTALL": "Insta·l·la ara",
+    "INSTALLER_FINISH": "Finalitza",
+    "INSTALLER_NATIVE_PROGRESS": "S'està preparant la instal·lació… %d%%",
+    "INSTALLER_PROGRESS_EXTRACT": "S'estan extreient els fitxers… %d%%",
+    "INSTALLER_PROGRESS_COPY": "S'estan instal·lant els fitxers… %d%%",
+    "INSTALLER_PROGRESS_REGISTER": "S'està acabant la instal·lació… %d%%",
+    "INSTALLER_PROGRESS_CLEAN": "S'estan netejant els fitxers temporals… %d%%",
+    "INSTALLER_CHOOSE_PATH": "Tria la ubicació",
+    "INSTALLER_BROWSE": "Navega",
+    "INSTALLER_LAUNCH": "Inicia ara",
+    "INSTALLER_LAUNCH_FAILED": "No s'ha pogut iniciar DeepSeek Harness. Torna-ho a provar, o desmarca «Inicia ara» i tanca l'instal·lador.",
+    "INSTALLER_UI_ERROR": "L'instal·lador no ha pogut inicialitzar la finestra. Tanca-la i torna-ho a provar.",
+    "INSTALLER_THEME_ERROR": "Fes servir /THEME=auto, /THEME=light o /THEME=dark.",
+    "INSTALLER_FAILED": "La instal·lació no s'ha completat. Tanca aquest instal·lador i torna-ho a provar. Si el problema continua, torna a baixar l'instal·lador.",
+    "INSTALLER_RUNNING": "El DeepSeek Harness s'està executant. Tanca'l des de la safata del sistema i torna-ho a provar.",
+    "INSTALLER_DIRECTORY_FAILED": "No s'ha pogut substituir la carpeta d'instal·lació.",
+    "INSTALLER_DIRECTORY_HINT": "Comprova l'accés a la carpeta d'instal·lació i tanca els programes que en facin servir els fitxers; després executa l'instal·lador una altra vegada. Copia els detalls de l'error si el problema continua.",
+    "INSTALLER_DIRECTORY_RESTORE_HINT": "No s'ha pogut restaurar la instal·lació anterior. Conserva la carpeta de còpia de seguretat que es mostra als detalls de l'error i posa't en contacte amb l'assistència abans de tornar a instal·lar.",
+    "INSTALLER_PATH_INVALID": "Tria un camí complet d'una carpeta local. No s'admeten les arrels d'unitats, les carpetes del sistema, els enllaços ni els caràcters especials.",
+    "INSTALLER_PATH_OWNERSHIP": "Tria una carpeta buida o la carpeta d'instal·lació registrada del DeepSeek Harness.",
+    "INSTALLER_PATH_WRITABLE": "Aquesta ubicació no admet escriptura. Tria una carpeta disponible per a l'usuari actual.",
+    "INSTALLER_DISK_SPACE": "No hi ha prou espai lliure al disc. Tria una altra ubicació.",
+    "INSTALLER_PER_USER": "Aquest instal·lador només és per a l'usuari actual. Desinstal·la primer la instal·lació existent per a tots els usuaris.",
+    "INSTALLER_EXTRACT_FAILED": "No s'han pogut extreir els fitxers de l'aplicació.",
+    "INSTALLER_EXTRACT_HINT": "És possible que un programa de seguretat hagi bloquejat un fitxer o que el disc sigui ple. Tanca aquest instal·lador i torna-ho a provar. Si continua fallant, envia'ns els detalls de l'error a continuació.",
+    "INSTALLER_EXTRACT_COPY": "Copia els detalls de l'error",
+    "INSTALLER_EXTRACT_EXPAND": "Mostra els detalls",
+    "INSTALLER_EXTRACT_COLLAPSE": "Amaga els detalls",
+    "INSTALLER_EXTRACT_SAVED": "S'ha desat l'informe complet a %s",
+    "INSTALLER_EXTRACT_UNSAVED": "No s'ha pogut desar l'informe complet. Fes servir «Copia els detalls de l'error» per conservar-lo.",
+    "INSTALLER_EXTRACT_COPIED": "S'han copiat els detalls de l'error al porta-retalls."
+  },
+  "uninstaller": {
+    "welcome": "Us donem la benvinguda",
+    "finished": "s'ha desinstal·lat"
+  }
+}
