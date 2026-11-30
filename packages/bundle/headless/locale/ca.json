@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Perfil sense interfície",
+    "description": "Executeu una sola tasca directament amb l'executor del nucli per a agents i sessions sobre dsh-base, sense capes d'amfitrió, HTTP ni de navegador."
+  }
+}

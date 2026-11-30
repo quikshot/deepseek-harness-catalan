@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Interfície de modificacions de Claude Code",
+    "description": "Mostreu l'arbre d'extensions de cada sessió a sobre del quadre d'entrada i envieu les accions dels botons al servei d'extensions."
+  }
+}

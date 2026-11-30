@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "session-query-sqlite",
+    "description": "Consulteu els registres de sessions i, quan la configuració ho activi, oferiu una cerca de text complet amb SQLite."
+  }
+}

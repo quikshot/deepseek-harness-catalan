@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "tool-pwsh-persistent",
+    "description": "Permeteu que la IA executi comandes de manera continuada en sessions de PowerShell que conserven l'estat."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Títols de sessió basats en tots els missatges",
+    "description": "Genereu els títols de les sessions a partir de tots els missatges de l'usuari de cada sessió."
+  }
+}

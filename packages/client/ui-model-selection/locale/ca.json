@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ui-model-selection",
+    "description": "Visualitzeu els models disponibles i canvieu el model que utilitza la sessió actual."
+  }
+}

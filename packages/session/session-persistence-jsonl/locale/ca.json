@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "session-persistence-jsonl",
+    "description": "Deseu els registres de la sessió en fitxers JSONL locals per recuperar-los i llegir-los més endavant."
+  }
+}

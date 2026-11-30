@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Importació de xats de DeepSeek",
+    "description": "Penjeu un ZIP d'exportació de xats del lloc web de DeepSeek amb el botó del costat de «Nova sessió»; cada conversa es converteix en una sessió a l'espai de treball que trieu.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -71,3 +71,11 @@ export const pt = {
   'code.copied': 'Copiado',
   'footnotes': 'Notas de rodapé',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  'viewer.label': 'Markdown',
+  'code.copy': 'Copia',
+  'code.copied': 'Copiat',
+  'footnotes': 'Notes al peu',
+} satisfies Record<keyof typeof en, string>

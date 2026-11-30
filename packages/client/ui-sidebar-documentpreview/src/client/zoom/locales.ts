@@ -80,3 +80,13 @@ export const zoomPt = {
   zoomFitWidth: 'Ajustar largura',
   zoomValue: '{percent}%',
 } satisfies typeof zoomEn
+
+/** Catalan dictionary, checked against the English keys. */
+export const zoomCa = {
+  zoomControls: 'Controls de zoom',
+  zoomMenu: 'Tria el zoom',
+  zoomOut: 'Redueix el zoom',
+  zoomIn: 'Amplia el zoom',
+  zoomFitWidth: 'Ajusta l\'amplada',
+  zoomValue: '{percent}%',
+} satisfies typeof zoomEn

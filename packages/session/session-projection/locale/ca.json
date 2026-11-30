@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "session-projection",
+    "description": "Genereu títols, estat i altres dades a partir dels registres de la sessió perquè altres funcions els puguin llegir."
+  }
+}

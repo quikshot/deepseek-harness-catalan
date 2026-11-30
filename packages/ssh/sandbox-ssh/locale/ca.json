@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Entorn aïllat de processos SSH",
+    "description": "Construïu ordres d'entorn aïllat per a processos POSIX remots mitjançant l'assistent SSH compartit."
+  }
+}

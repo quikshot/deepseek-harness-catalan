@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ptc-runtime-node",
+    "description": "Executeu codi que crida eines en un procés de Node dins de l'entorn aïllat."
+  }
+}

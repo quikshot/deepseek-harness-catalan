@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "subagent-fork-in-process",
+    "description": "Creeu subagents a partir d'un fragment de l'historial de la sessió pare."
+  }
+}

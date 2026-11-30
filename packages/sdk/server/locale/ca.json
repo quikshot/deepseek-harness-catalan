@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Servidor SDK",
+    "description": "Doneu servei als clients SDK en processos separats mitjançant JSON-RPC sobre l'entrada i la sortida estàndard."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Proveïdor de servidors de llenguatge d'entrada/sortida estàndard",
+    "description": "Connecteu-vos a servidors de llenguatge mitjançant subprocessos i JSON-RPC, obriu fitxers segons calgui i execuleu consultes de codi."
+  }
+}

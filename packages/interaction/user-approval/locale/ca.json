@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "user-approval",
+    "description": "Sol·liciteu a l'usuari autorització per a les operacions i devolueu el resultat de l'aprovació."
+  }
+}

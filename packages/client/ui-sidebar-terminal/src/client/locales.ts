@@ -197,3 +197,25 @@ export const pt = {
   'badge.readOnlyHint': 'Os comandos são executados no sandbox somente leitura do agente, incluindo os que você digitar aqui.',
   'badge.workspaceWriteHint': 'Os comandos são executados no sandbox do espaço de trabalho do agente, incluindo os que você digitar aqui.',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  'shortcut.noSession': 'Seleccioneu primer una sessió',
+  recoveryFailed: 'No s\'ha pogut recuperar el terminal: {message}', retryRecovery: 'Torna a provar la recuperació del terminal',
+  shell: 'Tria el shell', shellLoading: 'S\'estan carregant els shells…', shellEmpty: 'No hi ha cap shell disponible', description: 'Executeu comandes a l\'espai de treball de la sessió',
+  title: 'Terminal', new: 'Nou terminal', loading: 'S\'està llegint l\'entorn del terminal…', creating: 'S\'està iniciant…',
+  connecting: 'S\'està connectant…', disconnected: 'Desconnectat.', reconnect: 'Reconnecta',
+  readonly: 'Aquesta vista és de només lectura.', control: 'Agafa el control',
+  closed: 'Terminal tancat.', exited: 'El procés ha finalitzat ({code})', failed: 'Error del terminal: {message}',
+  rename: 'Nom del terminal', unavailable: 'No disponible', retry: 'Torna-ho a provar',
+  cleanupFailed: 'El terminal «{title}» no s\'ha pogut finalitzar: {message}',
+  missingTerminal: 'Aquest terminal ja no existeix. Obriu un terminal nou.',
+  inputFull: 'El buffer d\'entrada està ple. Reconnecteu i torneu-ho a provar.',
+  attachmentEnded: 'La connexió del terminal s\'ha acabat. Reconnecteu per continuar.',
+  invalidOutput: 'No s\'ha pogut rebre la pantalla del terminal. Reconnecteu per recuperar-la.',
+  terminalLimit: 'S\'ha assolit el límit de terminals. Tanqueu els terminals que no feu servir i torneu-ho a provar. Els terminals finalitzats també compten per al límit.',
+  'badge.agent': 'Agent', 'badge.agentHint': 'Obert per l\'agent. Si escriviu aquí, en preneu el control; després l\'agent només el pot llegir.',
+  'badge.sandbox': 'Entorn aïllat',
+  'badge.readOnlyHint': 'Les comandes s\'executen a l\'entorn aïllat de només lectura de l\'agent, incloses les que escriviu aquí.',
+  'badge.workspaceWriteHint': 'Les comandes s\'executen a l\'entorn aïllat de l\'espai de treball de l\'agent, incloses les que escriviu aquí.',
+} satisfies Record<keyof typeof en, string>

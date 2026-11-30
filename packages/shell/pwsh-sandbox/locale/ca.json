@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "pwsh-sandbox",
+    "description": "Executeu comandes de PowerShell dins de l'àmbit de permisos de l'entorn aïllat actual."
+  }
+}

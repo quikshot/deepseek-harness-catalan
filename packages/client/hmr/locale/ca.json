@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "hmr",
+    "description": "Sincronitzeu els connectors del navegador i actualitzeu les interfícies corresponents quan es reconstrueixi el codi."
+  }
+}

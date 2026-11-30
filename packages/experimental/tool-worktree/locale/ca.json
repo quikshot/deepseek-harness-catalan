@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Arbres de treball de Git",
+    "description": "Demaneu treball en una branca nova, i l'agent crea un arbre de treball de Git separat, hi continua la feina i deixa el directori de treball actual tal com és.",
+    "detail": "docs/DETAIL.md"
+  }
+}

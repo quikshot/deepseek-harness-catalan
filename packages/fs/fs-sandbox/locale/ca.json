@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "fs-sandbox",
+    "description": "Restringiu l'escriptura i l'edició de fitxers segons el mode de permisos actual."
+  }
+}

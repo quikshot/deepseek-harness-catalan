@@ -216,3 +216,29 @@ export const pt = {
   'error.unavailable': 'Falha na leitura: {message}',
   retry: 'Tentar novamente',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  loading: 'S\'està renderitzant el document…',
+  loadMore: 'Carrega\'n més',
+  changed: 'El fitxer ha canviat i es mostra el contingut anterior.',
+  reloadNow: 'Torna a carregar',
+  reload: 'Torna a llegir el fitxer',
+  autoRefresh: 'Actualització automàtica',
+  'autoRefresh.enable': 'Activa l\'actualització automàtica',
+  'autoRefresh.disable': 'Desactiva l\'actualització automàtica',
+  'wrap.enable': 'Activa l\'ajust de línia',
+  'wrap.disable': 'Desactiva l\'ajust de línia',
+  'wrap.aria': 'Ajust de línia',
+  openWith: 'Obre amb',
+  'viewer.text': 'Text pla',
+  resourceUnavailable: 'El servei de recursos de fitxers no està disponible.',
+  rendererUnavailable: 'La previsualització de {name} no està disponible.',
+  unsupportedFile: 'La previsualització d\'aquest tipus de fitxer encara no està disponible.',
+  'error.notFound': 'No s\'ha trobat cap fitxer. És possible que s\'hagi mogut o suprimit.',
+  'error.tooLarge': 'Aquesta pàgina supera el límit de {limit} i no es pot llegir.',
+  'error.notText': 'La previsualització d\'aquest tipus de fitxer encara no està disponible.',
+  'error.notRegularFile': 'No és un fitxer normal, no hi ha res a mostrar.',
+  'error.unavailable': 'No s\'ha pogut llegir: {message}',
+  retry: 'Torna-ho a provar',
+} satisfies Record<keyof typeof en, string>

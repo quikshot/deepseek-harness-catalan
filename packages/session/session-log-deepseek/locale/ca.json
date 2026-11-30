@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "session-log-deepseek",
+    "description": "Quan estigui activat, envieu els registres de la sessió a DeepSeek amb les peticions a l'API de models oficials."
+  }
+}

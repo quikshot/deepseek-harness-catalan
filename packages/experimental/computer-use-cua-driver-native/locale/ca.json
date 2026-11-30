@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Computer Use (Cua Driver)",
+    "description": "Permeteu al model operar l'escriptori amb l'entorn d'execució Cua Driver inclòs; calen permisos d'escriptori per a l'aplicació que inicia dsh."
+  }
+}

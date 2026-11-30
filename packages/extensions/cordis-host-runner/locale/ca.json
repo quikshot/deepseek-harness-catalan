@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "cordis-host-runner",
+    "description": "Gestioneu les definicions de connectors dinàmics temporals i n'executeu la part de servidor."
+  }
+}

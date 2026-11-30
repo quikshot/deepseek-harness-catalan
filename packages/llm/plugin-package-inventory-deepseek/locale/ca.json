@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "plugin-package-inventory-deepseek",
+    "description": "Envieu l'inventari dels paquets de connectors actius amb les peticions a l'API de models oficials de DeepSeek."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "deepseek-llm-api-extensions",
+    "description": "Permeteu que altres connectors afegeixin camps d'extensió a les peticions dels models de DeepSeek."
+  }
+}

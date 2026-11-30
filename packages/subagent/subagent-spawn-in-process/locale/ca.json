@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "subagent-spawn-in-process",
+    "description": "Creeu subagents nous en el procés actual per a tasques independents."
+  }
+}

@@ -232,3 +232,32 @@ export const pt = {
   closing: 'O serviço está sendo recarregado. Tente novamente em instantes.',
   transport: 'Não foi possível confirmar o resultado. Atualize e tente novamente.',
 } satisfies Record<RecommendationKey, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  heading: 'Connector recomanat',
+  official: 'Oficial',
+  detailsFor: 'Mostra els detalls: {title}',
+  'version-error': 'Aquest connector no és compatible amb aquesta versió del DSH. Actualitzeu el DSH i torneu-ho a provar.',
+  'management-error': 'No s\'ha pogut activar el connector. Obriu-ne els detalls per a comprovar l\'error i tornar-ho a provar.',
+  enable: 'Activa',
+  dismiss: 'Ara no',
+  working: 'S\'està treballant…',
+  scope: 'Disponible a totes les converses quan estigui actiu',
+  enabled: 'Actiu',
+  'already-enabled': 'Ja és seleccionat a Connectors. Obriu-ne els detalls per a comprovar-ne l\'estat d\'execució.',
+  dismissed: 'Descartat',
+  replaced: 'Substituït',
+  'restart-required': 'S\'ha desat. Reinicieu el DSH per a aplicar-ho.',
+  failed: 'No s\'ha pogut activar. Torneu-ho a provar o comproveu els connectors.',
+  retry: 'Torna-ho a provar',
+  unconfirmed: 'No s\'ha pogut confirmar si el connector s\'ha activat. Torneu-ho a provar per a comprovar-ho.',
+  'lookup-failed': 'No s\'han pogut carregar els detalls d\'aquest connector. Torna-ho a provar.',
+  retryLookup: 'Torna-ho a provar',
+  unavailable: 'Ara mateix aquest connector no es pot activar. Comproveu-lo a Connectors.',
+  unknown: 'Aquesta recomanació no està disponible. Torneu a obrir la conversa.',
+  'access-denied': 'No teniu permís per a canviar aquest perfil.',
+  'not-live-root': 'Feu servir aquesta recomanació a la conversa original.',
+  closing: 'El servei s\'està tornant a carregar. Torneu-ho a provar d\'aquí un moment.',
+  transport: 'No s\'ha pogut confirmar el resultat. Actualitzeu i torneu-ho a provar.',
+} satisfies Record<RecommendationKey, string>

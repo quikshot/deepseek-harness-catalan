@@ -56,6 +56,13 @@ export const pt = {
   approve: 'Permitir nesta sessão',
 } satisfies Record<keyof typeof en, string>
 
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  question: 'Permeteu que l\'agent controli aquesta aplicació mitjançant Computer Use?',
+  detail: 'Gestioneu els permisos de les aplicacions per a totes les sessions a la pàgina del connector.',
+  approve: 'Permet per a aquesta sessió',
+} satisfies Record<keyof typeof en, string>
+
 /** Display translations resolved by the Client; wire choices stay unchanged. */
 export const applicationAccessDisplay = {
   question: {

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "api-gateway",
+    "description": "Rebeu les crides a la interfície dels clients i encamineu-les als serveis corresponents."
+  }
+}

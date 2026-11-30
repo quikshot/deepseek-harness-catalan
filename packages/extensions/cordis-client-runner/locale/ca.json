@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "cordis-client-runner",
+    "description": "Carregueu i executeu la part de navegador dels connectors dinàmics temporals."
+  }
+}

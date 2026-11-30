@@ -130,3 +130,19 @@ export const pt = {
   'action.edit': 'Editar meta',
   'action.clear': 'Objetivo claro',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  'phase.active': 'Objectiu en curs',
+  'phase.active.disarmed': 'Objectiu no actiu',
+  'phase.paused': 'Objectiu pausat',
+  'phase.blocked': 'Objectiu bloquejat',
+  'objective.aria': 'Contingut de l\'objectiu',
+  'commandInput.aria': 'Entrada de comandes',
+  'action.save': 'Desa l\'objectiu',
+  'action.cancel': 'Cancel·la l\'edició',
+  'action.pause': 'Pausa l\'objectiu',
+  'action.resume': 'Reprèn l\'objectiu',
+  'action.edit': 'Edita l\'objectiu',
+  'action.clear': 'Esborra l\'objectiu',
+} satisfies Record<keyof typeof en, string>

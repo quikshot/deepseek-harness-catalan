@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Servei de servidors de llenguatge",
+    "description": "Registreu servidors de llenguatge per a les consultes de definició, referència, implementació i informació en passar-hi el cursor, amb errors coherents."
+  }
+}

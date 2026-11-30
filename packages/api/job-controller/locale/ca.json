@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "api-job-controller",
+    "description": "Proporcioneu contínuament als clients l'estat i la sortida de les feines en segon pla."
+  }
+}

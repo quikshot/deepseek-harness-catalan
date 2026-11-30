@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Context de desenvolupament del DSH",
+    "description": "Proporcioneu al model el directori del codi font del DSH i l'URL del web sense canviar-ne la indicació del sistema."
+  }
+}

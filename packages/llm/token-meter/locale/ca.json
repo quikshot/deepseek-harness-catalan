@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "token-meter",
+    "description": "Estimeu l'ús de tokens del context del model perquè funcions com la compressió calculin el pressupost."
+  }
+}

@@ -61,3 +61,11 @@ export const pt = {
   saved: 'Preferência salva',
   failed: 'Não foi possível salvar a preferência',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  title: 'Penja el registre de la sessió en fer servir l\'API oficial de models',
+  description: 'Ajudeu a millorar els models i productes de DeepSeek.',
+  saved: 'Preferència desada',
+  failed: 'No s\'ha pogut desar la preferència',
+} satisfies Record<keyof typeof en, string>

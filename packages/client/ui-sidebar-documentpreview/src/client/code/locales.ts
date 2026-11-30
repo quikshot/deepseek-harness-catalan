@@ -63,3 +63,10 @@ export const pt = {
   copy: 'Copiar',
   copied: 'Copiado',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  title: 'Codi',
+  copy: 'Copia',
+  copied: 'Copiat',
+} satisfies Record<keyof typeof en, string>

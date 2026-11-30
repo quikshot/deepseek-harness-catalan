@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "api-workspace-controller",
+    "description": "Oferiu als clients operacions sobre l'espai de treball i un estat que es pot recuperar en reconnectar."
+  }
+}

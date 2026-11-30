@@ -45,3 +45,8 @@ export const ru = {
 export const pt = {
   'quote.add': 'Citação de texto',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  'quote.add': 'Citació del text',
+} satisfies Record<keyof typeof en, string>

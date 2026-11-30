@@ -226,3 +226,30 @@ export const pt = {
   'empty.models': 'Nenhum modelo disponível.',
   'empty.efforts': 'Este modelo não fornece níveis de esforço de raciocínio.',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  'provider.account': 'Compte de DeepSeek',
+  'command.label': 'Model',
+  'command.description': 'Selecciona el model per a aquesta conversa',
+  'option.loadError': 'No s\'ha pogut carregar el catàleg: {message}',
+  'trigger.fallback': 'Selecciona el model',
+  'trigger.loading': 'S\'estan carregant els models…',
+  'trigger.selectAria': 'Selecciona el model',
+  'trigger.aria': 'Selecciona el model, actual {model}',
+  'trigger.ariaEffort': 'Selecciona el model, actual {model}, esforç de raonament {effort}',
+  'menu.aria': 'Model i esforç de raonament',
+  'menu.model': 'Model',
+  'menu.effort': 'Esforç',
+  'effort.providerDefault': 'Per defecte',
+  'status.loading': 'S\'està actualitzant la llista de models…',
+  'error.action': 'L\'operació del model ha fallat: {message}',
+  'error.sessionInUse': 'Aquesta sessió ja s\'està fent servir, possiblement per una altra instància de DSH en execució (com el dsh web o l\'aplicació d\'escriptori). Tanca les altres instàncies de DSH en execució i torna-ho a provar.',
+  'action.reload': 'Torna a carregar',
+  'warning.groupLoad': 'No s\'ha pogut carregar {name}: {message}',
+  'search.placeholder': 'Cerca models…',
+  'search.clear': 'Esborra la cerca',
+  'search.empty': 'Cap model hi coincideix.',
+  'empty.models': 'No hi ha cap model disponible.',
+  'empty.efforts': 'Aquest model no ofereix cap nivell d\'esforç de raonament.',
+} satisfies Record<keyof typeof en, string>

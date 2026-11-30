@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Percepció del temps",
+    "description": "Indiqueu al model l'hora actual, la zona horària del navegador i el temps transcorregut des del missatge anterior a cada pas."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "subprocess-local",
+    "description": "Proporcioneu als altres connectors la capacitat d'iniciar i gestionar processos locals."
+  }
+}

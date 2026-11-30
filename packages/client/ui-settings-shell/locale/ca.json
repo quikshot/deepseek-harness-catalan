@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ui-settings-shell",
+    "description": "Configureu el temps d'espera d'execució de les comandes i el límit de longitud de la sortida."
+  }
+}

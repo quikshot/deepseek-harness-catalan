@@ -161,3 +161,21 @@ export const pt = {
   saveFailed: 'A implantação não aceitou esses valores; eles foram deixados para você corrigir.',
   invalidNumber: 'Insira um número ou deixe em branco para usar o padrão.',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  title: 'Shell',
+  description: 'Limiteu el temps d\'execució de cada comanda i la quantitat de sortida que pot generar.',
+  timeoutMs: 'Temps d\'espera de la comanda (ms)',
+  timeoutMsHint: 'Estona que una comanda pot estar executant-se abans que s\'aturi.',
+  maxOutputBytes: 'Límit de sortida per flux (bytes)',
+  maxOutputBytesHint: 'La sortida que ultrapassa aquest límit es desa en un fitxer temporal en lloc de perdre\'s.',
+  overridden: 'Substituït',
+  reset: 'Restableix el valor per defecte',
+  readOnly: 'Aquest desplegament desa els paràmetres només de lectura.',
+  unavailable: 'Aquest connector no està carregat, per això ara mateix no es pot configurar.',
+  save: 'Desa',
+  saving: 'S\'està desant…',
+  saveFailed: 'El desplegament no ha acceptat aquests valors; s\'han mantingut aquí perquè els corregiu.',
+  invalidNumber: 'Introduïu un número o deixeu el camp buit per a fer servir el valor per defecte.',
+} satisfies Record<keyof typeof en, string>

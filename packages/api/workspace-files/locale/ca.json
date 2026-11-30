@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "api-workspace-files",
+    "description": "Oferiu la lectura de fitxers de l'espai de treball, el llistat de directoris i l'actualització de la informació dels fitxers."
+  }
+}

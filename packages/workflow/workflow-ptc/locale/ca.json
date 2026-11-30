@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "workflow-ptc",
+    "description": "Executeu el codi d'orquestració de fluxos de treball amb l'entorn d'execució PTC compartit."
+  }
+}

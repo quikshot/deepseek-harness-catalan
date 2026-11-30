@@ -144,3 +144,19 @@ export const pt = {
   saveFailed: 'A implantação não aceitou esses valores; eles foram deixados para você corrigir.',
   invalidNumber: 'Insira um número ou deixe em branco para usar o padrão.',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  title: 'Bucle de l\'agent',
+  description: 'Controleu com l\'agent distribueix les crides d\'eina.',
+  maxParallel: 'Crides d\'eines paral·leles',
+  maxParallelHint: 'Límit màxim de crides paral·leles segures que s\'executen alhora dins d\'un mateix pas.',
+  overridden: 'Substituït',
+  reset: 'Restableix el valor per defecte',
+  readOnly: 'Aquest desplegament desa els paràmetres només de lectura.',
+  unavailable: 'Aquest connector no està carregat, per això ara mateix no es pot configurar.',
+  save: 'Desa',
+  saving: 'S\'està desant…',
+  saveFailed: 'El desplegament no ha acceptat aquests valors; s\'han mantingut aquí perquè els corregiu.',
+  invalidNumber: 'Introduïu un número o deixeu el camp buit per a fer servir el valor per defecte.',
+} satisfies Record<keyof typeof en, string>

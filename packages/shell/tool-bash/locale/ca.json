@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "tool-bash",
+    "description": "Permeteu que la IA executi comandes de Bash i que gestioni l'execució en segon pla i les peticions de permís segons la configuració."
+  }
+}

@@ -1,4 +1,4 @@
-import { zoomEn, zoomJa, zoomEs, zoomFr, zoomDe, zoomRu, zoomPt, zoomZh } from '../zoom/locales.ts'
+import { zoomEn, zoomJa, zoomEs, zoomFr, zoomDe, zoomRu, zoomPt, zoomCa, zoomZh } from '../zoom/locales.ts'
 
 /** Locale-owned image renderer labels and status text. */
 export const zh = {
@@ -88,4 +88,14 @@ export const pt = {
   loading: 'Renderizando documento...',
   failed: 'Esta imagem não pôde ser exibida.',
   unsupported: 'A visualização da imagem requer o conteúdo completo do arquivo.',
+} satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  ...zoomCa,
+  title: 'Imatge',
+  preview: 'Previsualització de la imatge: {name}',
+  loading: 'S\'està renderitzant el document…',
+  failed: 'Aquesta imatge no s\'ha pogut mostrar.',
+  unsupported: 'La previsualització d\'imatges requereix el contingut complet del fitxer.',
 } satisfies Record<keyof typeof en, string>

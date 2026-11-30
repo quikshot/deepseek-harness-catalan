@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ui-approval",
+    "description": "Mostreu les accions pendents d'aprovació i retorneu la tria de l'usuari a la tasca en execució."
+  }
+}

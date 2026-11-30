@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "permission-presets",
+    "description": "Gestioneu el mode de permisos seleccionat per l'usuari i unifiqueu les polítiques de l'entorn aïllat i d'aprovació corresponents."
+  }
+}

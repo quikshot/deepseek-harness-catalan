@@ -130,3 +130,19 @@ export const pt = {
   'menu.downloaded': 'Download concluído',
   'path.revealError': 'Não foi possível mostrar o local do arquivo. Tente novamente.',
 } satisfies Record<FileActionKey, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  'menu.finder': 'Mostra al Finder',
+  'menu.reveal': 'Mostra a la carpeta',
+  'menu.saveAs': 'Desa com…',
+  'menu.copied': 'Copiat',
+  'menu.copyImage': 'Copia la imatge',
+  'menu.download': 'Descarrega',
+  'menu.saveFailed': 'No s\'ha pogut desar. Comproveu la font i la destinació i torneu-ho a provar.',
+  'menu.copyFailed': 'No s\'ha pogut copiar. Comproveu que el contingut estigui disponible i torneu-ho a provar.',
+  'menu.saved': 'Desat',
+  'menu.downloadStarted': 'S\'ha iniciat la baixada',
+  'menu.downloaded': 'Baixada completada',
+  'path.revealError': 'No s\'ha pogut mostrar la ubicació del fitxer. Torneu-ho a provar.',
+} satisfies Record<FileActionKey, string>

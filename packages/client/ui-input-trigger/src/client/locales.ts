@@ -110,3 +110,16 @@ export const pt = {
   'crumbs.aria': 'Navegação de pastas',
   'suggestions.aria': 'Sugestões de gatilho',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  'command': 'Comandes',
+  'skill': 'Habilitats',
+  'subagent': 'Subagents',
+  'loading': 'S\'està carregant…',
+  'drill.aria': 'Navega per la carpeta',
+  'drill.hint': 'Navega per la carpeta',
+  'drill.key': 'Tab',
+  'crumbs.aria': 'Navegació per carpetes',
+  'suggestions.aria': 'Suggeriments d\'activadors',
+} satisfies Record<keyof typeof en, string>

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "product-telemetry-otel",
+    "description": "Reporteu esdeveniments d'ús del producte determinats a un servei configurat mitjançant OpenTelemetry."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ui-trajectory",
+    "description": "Visualitzeu per torns els registres d'execució, com ara els missatges, les crides d'eina, la durada i els tokens."
+  }
+}

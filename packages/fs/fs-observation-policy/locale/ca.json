@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "fs-observation-policy",
+    "description": "Exigiu que la IA llegeixi els fitxers abans d'editar-los i en torni a confirmar el contingut quan canvien."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "typert-registry",
+    "description": "Proporcioneu als connectors la informació de tipus de l'entorn d'execució i les definicions de crides remotes."
+  }
+}

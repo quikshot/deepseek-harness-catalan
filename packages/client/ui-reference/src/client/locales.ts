@@ -172,3 +172,22 @@ export const pt = {
   'time.months': '{n} mês',
   'time.years': '{n}s',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  'section.files': 'Fitxers i carpetes',
+  'section.subagents': 'Subagents',
+  'section.sessions': 'Sessions',
+  'candidate.noCwd': '(sense cwd)',
+  'crumb.root': 'Espai de treball',
+  'fileOpen.title': 'No s\'ha pogut obrir el fitxer',
+  'fileOpen.failed': 'No s\'ha pogut obrir «{path}». Torneu-ho a provar o tanqueu aquest missatge.',
+  'fileOpen.close': 'Tanca',
+  'fileOpen.retry': 'Torna-ho a provar',
+  'time.now': 'ara',
+  'time.minutes': '{n}min',
+  'time.hours': '{n}h',
+  'time.days': '{n}d',
+  'time.months': '{n}mes',
+  'time.years': '{n}any',
+} satisfies Record<keyof typeof en, string>

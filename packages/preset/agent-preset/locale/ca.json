@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "agent-preset",
+    "description": "Declareu una configuració predefinida d'agent i la combinació de connectors que utilitza."
+  }
+}

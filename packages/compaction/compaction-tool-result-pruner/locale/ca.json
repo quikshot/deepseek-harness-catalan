@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "compaction-tool-result-pruner",
+    "description": "Quan la pressió del context és alta, retalleu les sortides de les eines massa llargues i en conserveu el començament i el final."
+  }
+}

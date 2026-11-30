@@ -247,3 +247,33 @@ export const pt = {
   'load.failed.detail': 'Falha no carregamento da página ({code}): {description}',
   'address.unknown': 'A página navegada; esta operadora não consegue ler seu novo URL.',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  'type.label': 'Navegador',
+  'guide.title': 'Navegador',
+  'guide.description': 'Navegueu per pàgines web',
+  'shortcut.noSession': 'Obriu primer una sessió',
+  'address.placeholder': 'Introduïu una adreça HTTP(S)',
+  'address.changed': 'L\'URL ha canviat',
+  back: 'Enrere',
+  forward: 'Endavant',
+  reload: 'Torna a carregar',
+  go: 'Ves',
+  external: 'Obre en el navegador del sistema',
+  'sandbox.disable': 'Desactiva les restriccions de l\'entorn aïllat',
+  'sandbox.enable': 'Restaura les restriccions de l\'entorn aïllat',
+  'sandbox.warning': 'Les restriccions de l\'entorn aïllat són desactivades; la pàgina pot navegar l\'aplicació de primer nivell i fer servir baixades, finestres modals i bloquejos d\'entrada.',
+  start: 'Introduïu una adreça HTTP(S) per començar a navegar',
+  loading: 'S\'està obrint…',
+  'restore.previous': 'Obert anteriorment',
+  'restore.action': 'Restaura la pàgina',
+  'error.empty': 'Introduïu una adreça.',
+  'error.invalid': 'L\'adreça no és vàlida o és massa llarga.',
+  'error.protocol': 'Només s\'admeten les adreces HTTP i HTTPS; per a fitxers locals, feu servir la previsualització del document.',
+  'error.credentials': 'Les adreces no poden contenir un nom d\'usuari ni una contrasenya.',
+  'error.application-origin': 'El navegador integrat no pot obrir la pròpia aplicació DSH.',
+  'load.failed': 'La pàgina no s\'ha pogut carregar; torna-la a carregar o obre-la en el navegador del sistema.',
+  'load.failed.detail': 'No s\'ha pogut carregar la pàgina ({code}): {description}',
+  'address.unknown': 'La pàgina ha canviat d\'adreça; aquest contenidor no pot llegir el nou URL.',
+} satisfies Record<keyof typeof en, string>

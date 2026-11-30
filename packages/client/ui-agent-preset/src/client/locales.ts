@@ -1,6 +1,6 @@
 /** Locale bundles for the agent-preset hero chip, header label, and management section. */
 
-import { guideEn, guideJa, guideEs, guideFr, guideDe, guideRu, guidePt, guideZh, type PresetGuideKey } from './guide-locales.ts'
+import { guideEn, guideJa, guideEs, guideFr, guideDe, guideRu, guidePt, guideCa, guideZh, type PresetGuideKey } from './guide-locales.ts'
 
 /** Locale keys these surfaces render. */
 export type AgentPresetSettingsKey =
@@ -381,5 +381,50 @@ export const pt = {
   createPluginChecking: 'Verificando se o modo Criador está disponível',
   createPluginUnavailable: 'Temporariamente indisponível. Reabra este menu para tentar novamente',
   createPluginMissing: 'O modo criador não está incluído nesta configuração',
+
+} satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  ...guideCa,
+  builtInGroup: 'Integrades', customGroup: 'Personalitzades',
+  sectionIntro: 'Trieu les eines de l\'agent i com treballa. Feu servir el mode estàndard per a les tasques del dia a dia, o el mode creador per afegir capacitats al DSH.',
+
+  seatHint: 'Tria la configuració predefinida d\'agent per a la tasca nova',
+  headerHint: 'La configuració predefinida d\'agent que es va triar quan va començar aquesta tasca',
+  nav: 'Configuracions predefinides d\'agent',
+
+  setDefault: 'Estableix com a per defecte per a tasques noves',
+  view: 'Visualitza la configuració',
+
+  presetStandardName: 'Mode estàndard',
+  presetStandardDescription:
+    'Treballa amb codi, fitxers i informació. És adequat per a la majoria de tasques, amb cerca, edició, comandes de terminal i altres eines disponibles segons calgui.',
+  presetPtcName: 'Mode PTC',
+  presetPtcDescription:
+    'Inclou totes les capacitats del mode estàndard. És més adequat per a tasques que criden eines en lots i després filtren, organitzen, deduplicen, compten o resumeixen els resultats.',
+  presetMinimalName: 'Mode mínim',
+  presetMinimalDescription:
+    'L\'agent fa servir un terminal i la lectura d\'imatges, amb compressió del context. Útil per provar i comparar el rendiment bàsic.',
+  presetCordisName: 'Mode creador',
+  presetCordisDescription:
+    'Personalitzeu el DSH mitjançant la conversa. Deixeu que l\'agent escrigui connectors que afegeixin funcions o interfície, o que combini eines i indicacions per crear el vostre propi mode.',
+
+  inUse: 'Per defecte per a tasques noves',
+
+  noDescription: 'Sense descripció.',
+  brokenBadge: 'No s\'ha pogut carregar',
+
+  switchRefused: 'No s\'ha pogut canviar a {name}: {reason}',
+  standardUnavailable: 'El mode estàndard no està disponible. Restaura\'l o tria un altre mode disponible.',
+
+  close: 'Tanca',
+
+  creatorDraft: 'Deixa que l\'agent m\'ajudi a crear una configuració predefinida',
+  createPlugin: 'Deixa que l\'agent creï un connector',
+  createPluginDescription: 'Entra en el mode creador i crea el teu propi connector de DSH',
+  createPluginChecking: 'S\'està comprovant si el mode creador està disponible',
+  createPluginUnavailable: 'No està disponible temporalment. Torna a obrir aquest menú per tornar-ho a provar',
+  createPluginMissing: 'El mode creador no està inclòs en aquesta configuració',
 
 } satisfies Record<keyof typeof en, string>

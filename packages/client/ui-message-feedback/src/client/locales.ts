@@ -201,3 +201,27 @@ export const pt = {
   'error.generic': 'Não foi possível salvar o feedback',
   'error.noteTooLarge': 'A descrição é muito longa; encurte-o e envie novamente',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  'action.like': 'Resposta encertada',
+  'action.likeActive': 'Suprimeix la valoració',
+  'action.dislike': 'Resposta incorrecta',
+  'action.dislikeActive': 'Suprimeix la valoració',
+  'dialog.title': 'Envia els comentaris',
+  'dialog.categories': 'Categoria dels comentaris',
+  'dialog.detail': 'Detalls dels comentaris',
+  'dialog.hint': 'Afegeix-hi detalls per ajudar-nos a millorar. L\'enviament inclourà el registre de la conversa actual.',
+  'category.task-result': 'Resultat de la tasca',
+  'category.instruction-following': 'Comprensió i seguiment de les indicacions',
+  'category.product-interaction': 'Funcions del producte i interacció',
+  'category.service-stability': 'Estabilitat i velocitat',
+  'category.resource-cost': 'Ús i cost dels recursos',
+  'category.security-privacy-permission': 'Seguretat, privadesa i permisos',
+  'category.other': 'Altres',
+  'toast.recorded': 'Gràcies pels vostres comentaris',
+  'error.conflict': 'Aquests comentaris han canviat en un altre lloc; es mostra l\'estat més recent',
+  'error.load': 'No s\'han pogut carregar els comentaris',
+  'error.generic': 'No s\'han pogut desar els comentaris',
+  'error.noteTooLarge': 'La descripció és massa llarga; escurça-la i envia-la de nou',
+} satisfies Record<keyof typeof en, string>

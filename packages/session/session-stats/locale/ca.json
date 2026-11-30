@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "session-stats",
+    "description": "Resumiu les estadístiques de la sessió, com ara el nombre d'interaccions i el temps transcorregut."
+  }
+}

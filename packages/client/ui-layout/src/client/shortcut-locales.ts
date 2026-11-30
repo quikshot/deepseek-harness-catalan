@@ -22,3 +22,6 @@ export const ru = { toggle: 'Переключить левую боковую п
 
 /** Portuguese dictionary, checked against the English keys. */
 export const pt = { toggle: 'Alternar barra lateral esquerda' } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = { toggle: 'Commuta la barra lateral esquerra' } satisfies Record<keyof typeof en, string>

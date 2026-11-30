@@ -181,3 +181,25 @@ export const pt = {
   'status.cancelled': 'Cancelado',
   'status.interrupted': 'Interrompido',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  'run.title': '{name}',
+  'run.members.one': '{count} membre',
+  'run.members.other': '{count} membres',
+  'run.empty': 'No s\'ha iniciat cap membre',
+  'phase.unassigned': 'Sense fase',
+  'phase.empty': 'El nom de la fase és buit',
+  'statusCount.running': 'En execució {count}',
+  'statusCount.completed': 'Completats {count}',
+  'statusCount.failed': 'Fallats {count}',
+  'statusCount.cancelled': 'Cancel·lats {count}',
+  'statusCount.interrupted': 'Interromputs {count}',
+  'member.empty': 'El nom del membre és buit',
+  'member.open': 'Obre {name}',
+  'status.running': 'En execució',
+  'status.completed': 'Completat',
+  'status.failed': 'Fallat',
+  'status.cancelled': 'Cancel·lat',
+  'status.interrupted': 'Interromput',
+} satisfies Record<keyof typeof en, string>

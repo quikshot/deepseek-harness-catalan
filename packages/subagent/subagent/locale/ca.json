@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "subagent",
+    "description": "Gestioneu els rerefons de subagents i proporcioneu una interfície unificada per a la delegació de tasques."
+  }
+}

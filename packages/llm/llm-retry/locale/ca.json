@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "llm-retry",
+    "description": "Torneu a provar les peticions fallides segons la política del proveïdor del model."
+  }
+}

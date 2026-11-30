@@ -162,3 +162,23 @@ export const pt = {
   'chip.on.title': 'Modo de planejamento ativado – clique para desligar (/plan off)',
   'chip.exitFailed': 'Falha ao sair do modo de plano',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  'chip.label': 'Pla',
+  'preview.title': 'Pla',
+  'preview.document': 'Pla · Markdown',
+  'preview.action': 'Obre',
+  'preview.open': 'Obre el pla a la barra lateral',
+  'preview.full': 'Mostra el pla complet',
+  'preview.openNamed': 'Obre el pla: {title}',
+  'preview.loading': 'S\'està carregant el pla…',
+  'preview.failed': 'No s\'ha pogut carregar el pla',
+  'preview.invalidAddress': 'L\'adreça del pla no és vàlida',
+  'preview.notFound': 'No s\'ha trobat aquest pla',
+  'preview.unavailable': 'La vista prèvia del pla no està disponible',
+  'preview.expired': 'Aquesta vista prèvia temporal del pla ha caducat. Torna a obrir-la des de la targeta de revisió pendent.',
+  'chip.on.aria': 'Mode de pla activat, prem per desactivar',
+  'chip.on.title': 'Mode de pla activat — feu clic per desactivar-lo (/plan off)',
+  'chip.exitFailed': 'No s\'ha pogut sortir del mode de pla',
+} satisfies Record<keyof typeof en, string>

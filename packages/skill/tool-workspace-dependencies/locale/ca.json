@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Dependències de l'espai de treball",
+    "description": "Proporcioneu camins absoluts als entorns d'execució de Python, Node.js i pnpm inclosos en el paquet."
+  }
+}

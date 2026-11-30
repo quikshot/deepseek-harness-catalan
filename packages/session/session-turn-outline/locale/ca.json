@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "session-turn-outline",
+    "description": "Genereu l'índex de torns de la sessió, que permet localitzar i saltar a les interaccions de l'historial."
+  }
+}

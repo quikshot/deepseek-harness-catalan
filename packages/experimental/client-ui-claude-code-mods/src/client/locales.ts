@@ -69,3 +69,11 @@ export const pt = {
   'press.failed': 'O botão falhou: {message}',
   'press.stale': 'Esse botão pertencia a um desenho anterior; a banda se atualizou',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  band: 'Modificacions del Claude Code',
+  pressing: 'S\'està treballant…',
+  'press.failed': 'El botó ha fallat: {message}',
+  'press.stale': 'Aquest botó pertanyia a un dibuix anterior; la franja s\'ha actualitzat',
+} satisfies Record<keyof typeof en, string>

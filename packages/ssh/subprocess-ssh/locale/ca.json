@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Subprocessos SSH",
+    "description": "Proporcioneu subprocessos i terminals mitjançant l'assistent POSIX SSH compartit."
+  }
+}

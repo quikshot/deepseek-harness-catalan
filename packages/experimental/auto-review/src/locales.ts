@@ -48,6 +48,12 @@ export const pt = {
   deniedWithReason: (reason: string): string => `Auto review negou esta chamada: ${reason}`,
 } satisfies typeof en
 
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  denied: 'La revisió automàtica ha rebutjat aquesta crida d\'eina.',
+  deniedWithReason: (reason: string): string => `La revisió automàtica ha rebutjat aquesta crida d'eina: ${reason}`,
+} satisfies typeof en
+
 /**
  * Build all display translations without translating the reviewer's raw reason.
  * @param reason - optional reviewer explanation.

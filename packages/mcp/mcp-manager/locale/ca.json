@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Gestor de servidors MCP",
+    "description": "Gestioneu els servidors MCP configurats a la «Configuració» o registrats pels connectors, i informeu del seu estat de connexió."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "tool-call-timeout-policy",
+    "description": "Envieu senyals de cancel·lació segons el límit de temps de cada eina i retorneu un resultat de temps d'espera exhaurit."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Rerefons de terminals de la barra lateral",
+    "description": "Executeu els terminals persistents de l'agent com a pestanyes de la barra lateral que l'usuari pot observar i controlar, i permeteu que l'agent llegeixi els terminals propis de l'usuari."
+  }
+}

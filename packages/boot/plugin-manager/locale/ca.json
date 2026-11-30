@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "plugin-manager",
+    "description": "Gestioneu els connectors i els paquets de connectors de la configuració d'execució actual, amb instal·lació, eliminació i activació o desactivació."
+  }
+}

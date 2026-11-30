@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "session-telemetry-otel",
+    "description": "Envieu els registres de la sessió pertinents mitjançant OpenTelemetry, d'acord amb la política d'autorització dels comentaris."
+  }
+}

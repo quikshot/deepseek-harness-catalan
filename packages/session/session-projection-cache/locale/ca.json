@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "session-projection-cache",
+    "description": "Deseu a la memòria cau l'estat generat a partir dels registres de la sessió perquè funcions com la llista de sessions el llegeixin de pressa."
+  }
+}

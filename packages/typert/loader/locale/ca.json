@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "typert-loader",
+    "description": "Carregueu la informació de tipus generada pels connectors perquè l'entorn d'execució la pugui consultar i cridar."
+  }
+}

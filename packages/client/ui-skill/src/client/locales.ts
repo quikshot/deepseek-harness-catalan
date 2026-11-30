@@ -101,3 +101,15 @@ export const pt = {
   'row.inspect': 'Inspecionar',
   'menu.userOnly': 'somente usuário',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  'row.title': 'Habilitat',
+  'row.running': 'S\'està carregant l\'habilitat',
+  'row.preparing': 'S\'està preparant la càrrega d\'una habilitat',
+  'row.failed': 'No s\'ha pogut carregar l\'habilitat',
+  'row.stopped': 'S\'ha aturat la càrrega de l\'habilitat',
+  'row.instructions': 'Instruccions',
+  'row.inspect': 'Inspecciona',
+  'menu.userOnly': 'només d\'usuari',
+} satisfies Record<keyof typeof en, string>

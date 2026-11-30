@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "api-session-controller",
+    "description": "Oferiu als clients la lectura de sessions, el control d'execució i les actualitzacions d'estat."
+  }
+}

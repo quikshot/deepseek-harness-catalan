@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Directoris de treball de la sessió",
+    "description": "Gestioneu els directoris de treball de la sessió, en deseu els canvis de directori i proporcioneu al model el context del directori de treball."
+  }
+}

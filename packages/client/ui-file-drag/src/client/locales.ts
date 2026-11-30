@@ -22,6 +22,9 @@ export const ru = { failed: 'Перетащить не удалось. Попр�
 /** Portuguese dictionary, checked against the English keys. */
 export const pt = { failed: 'Falha ao arrastar. Tente novamente.' } satisfies Record<keyof typeof en, string>
 
+/** Catalan dictionary, checked against the English keys. */
+export const ca = { failed: 'No s\'ha pogut arrossegar. Torneu-ho a provar.' } satisfies Record<keyof typeof en, string>
+
 declare module '@deepseek-ai/dsh-client-ui-slots' {
   interface LocaleNamespaceMap {
     /** File transfer failure feedback. */

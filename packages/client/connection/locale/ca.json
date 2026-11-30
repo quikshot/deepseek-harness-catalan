@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "connection",
+    "description": "Establiu la comunicació autenticada del client i gestioneu el cicle de vida de la connexió."
+  }
+}

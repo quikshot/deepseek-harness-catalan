@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sistema de fitxers SSH",
+    "description": "Accediu als fitxers remots mitjançant l'assistent POSIX SSH compartit."
+  }
+}

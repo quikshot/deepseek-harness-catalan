@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "compaction-image-offload",
+    "description": "Substituïu les imatges de l'historial que superen el pressupost d'imatges del model per referències d'adjunts i torneu a provar la petició."
+  }
+}

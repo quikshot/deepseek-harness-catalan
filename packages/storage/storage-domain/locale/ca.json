@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "storage-domain",
+    "description": "Valideu i deseu dades clau-valor segons l'estructura de dades i notifiqueu als altres connectors quan es produeixin canvis."
+  }
+}

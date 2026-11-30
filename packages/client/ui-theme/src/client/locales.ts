@@ -234,3 +234,32 @@ export const pt = {
   'fontFamily.placeholder': 'Padrão',
   'fontSize.more': 'Mais configurações de fonte',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  'appearance.title': 'Aparença',
+  'appearance.light': 'Clar',
+  'appearance.dark': 'Fosc',
+  'appearance.system': 'Del sistema',
+  'fontSize.text.title': 'Mida de la lletra',
+  'fontSize.text.description': 'Només afecta el contingut de la conversa',
+  'fontSize.text.increase': 'Augmenta la mida de la lletra',
+  'fontSize.text.decrease': 'Redueix la mida de la lletra',
+  'fontSize.code.title': 'Mida de la lletra del codi',
+  'fontSize.code.description': 'S\'usa per als blocs de codi, el codi en línia i la sortida de les eines',
+  'fontSize.code.increase': 'Augmenta la mida de la lletra del codi',
+  'fontSize.code.decrease': 'Redueix la mida de la lletra del codi',
+  'fontSize.terminal.title': 'Mida de la lletra del terminal',
+  'fontSize.terminal.description': 'S\'usa per al terminal de la barra lateral',
+  'fontSize.terminal.increase': 'Augmenta la mida de la lletra del terminal',
+  'fontSize.terminal.decrease': 'Redueix la mida de la lletra del terminal',
+  'fontSize.unit': 'px',
+  'fontFamily.text.title': 'Tipus de lletra del text',
+  'fontFamily.text.description': 'S\'usa per a la interfície i el text de la conversa. Separa els tipus de lletra amb comes; deixa-ho en blanc per fer servir el valor per defecte',
+  'fontFamily.code.title': 'Tipus de lletra del codi',
+  'fontFamily.code.description': 'S\'usa per als blocs de codi, el codi en línia i la sortida de les eines. Separa els tipus de lletra amb comes; deixa-ho en blanc per fer servir el valor per defecte',
+  'fontFamily.terminal.title': 'Tipus de lletra del terminal',
+  'fontFamily.terminal.description': 'S\'usa per al terminal de la barra lateral. Separa els tipus de lletra amb comes; deixa-ho en blanc per fer servir el valor per defecte',
+  'fontFamily.placeholder': 'Per defecte',
+  'fontSize.more': 'Més paràmetres de lletra',
+} satisfies Record<keyof typeof en, string>

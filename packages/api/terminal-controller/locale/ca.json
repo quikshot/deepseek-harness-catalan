@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "api-terminal-controller",
+    "description": "Oferiu als clients la creació, l'entrada, la lectura i la recuperació dels terminals de sessió."
+  }
+}

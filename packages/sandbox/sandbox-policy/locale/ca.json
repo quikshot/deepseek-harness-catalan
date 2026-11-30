@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "sandbox-policy",
+    "description": "Determineu les restriccions de cada operació segons el mode de permisos de la sessió actual i l'espai de treball."
+  }
+}

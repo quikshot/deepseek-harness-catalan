@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Subagent de Claude Code",
+    "description": "Delegueu una tasca a Claude Code amb la seva autenticació i configuració natives."
+  }
+}

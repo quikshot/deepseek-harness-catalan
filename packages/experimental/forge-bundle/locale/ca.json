@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Peticions de canvi i arbres de treball",
+    "description": "Tingueu al costat de la conversa les peticions d'extracció de GitHub vinculades: feu el seguiment de les comprovacions i les revisions, inspeccioneu les diferències i envieu comentaris a l'agent. Reviseu els canvis locals i utilitzeu un arbre de treball separat per aïllar cada tasca. Les funcions de GitHub requereixen la CLI gh instal·lada i amb la sessió iniciada a l'amfitrió.",
+    "detail": "docs/DETAIL.md"
+  }
+}

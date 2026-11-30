@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Traducció automàtica del raonament",
+    "description": "Traduïu les files «Pensament» desplegades a la llengua que trieu mentre l'agent les escriu, i amb «Mostra l'original» torneu al text original.",
+    "detail": "docs/DETAIL.md"
+  }
+}

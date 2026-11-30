@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ui-settings-agent-loop",
+    "description": "Configureu el límit de crides d'eina que s'executen simultàniament."
+  }
+}

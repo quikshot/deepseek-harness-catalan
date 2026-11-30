@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "terminal-bash",
+    "description": "Proporcioneu terminals de shell que conserven l'estat entre diverses crides."
+  }
+}

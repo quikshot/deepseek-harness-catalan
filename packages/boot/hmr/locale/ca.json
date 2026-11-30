@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "hmr",
+    "description": "Torneu a carregar el codi i la configuració dels connectors mentre l'aplicació s'està executant."
+  }
+}

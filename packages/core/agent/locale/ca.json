@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "agent",
+    "description": "Gestioneu les instàncies d'agent amb el seu context d'execució i els seus esdeveniments."
+  }
+}

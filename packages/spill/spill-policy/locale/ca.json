@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "spill-policy",
+    "description": "Limiteu la longitud dels resultats d'eines que van directament al context i conserveu el camí de lectura del resultat complet."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "bash-sandbox",
+    "description": "Executeu comandes de Bash dins de l'àmbit de permisos de l'entorn aïllat actual."
+  }
+}

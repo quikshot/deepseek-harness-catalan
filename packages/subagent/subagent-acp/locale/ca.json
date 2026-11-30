@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Rerefons de subagents ACP",
+    "description": "Executeu agents externs en subprocessos mitjançant l'ACP."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Rerefons de subagents de l'SDK del DSH",
+    "description": "Executeu el DSH en un subprocesso mitjançant l'SDK de TypeScript i JSON-RPC sobre l'entrada i la sortida estàndard."
+  }
+}

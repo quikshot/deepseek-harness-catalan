@@ -85,3 +85,14 @@ export const pt = {
   'createPrompt.conversation': 'Crie um plug-in de visualização de conversa DSH.',
   'createPrompt.rightbar': 'Crie um plug-in DSH com uma entrada na barra lateral direita.',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  'pinTooltip': 'Fixa a la barra lateral esquerra',
+  'pin': 'Fixa {name} a la barra lateral',
+  install: 'Explora altres connectors',
+  create: 'Crea el teu connector',
+  'createPrompt.sidebar': 'Crea un connector DSH amb una entrada a la barra lateral esquerra.',
+  'createPrompt.conversation': 'Crea un connector DSH de vista de conversa.',
+  'createPrompt.rightbar': 'Crea un connector DSH amb una entrada a la barra lateral dreta.',
+} satisfies Record<keyof typeof en, string>

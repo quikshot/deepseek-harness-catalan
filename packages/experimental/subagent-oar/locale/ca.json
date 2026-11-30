@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Subagents OAR",
+    "description": "Delegueu tasques en els agents de programació instal·lats mitjançant OAR, amb configuracions de Codex i Claude Code."
+  }
+}

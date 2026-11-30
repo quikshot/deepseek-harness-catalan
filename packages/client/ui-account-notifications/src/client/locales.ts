@@ -14,5 +14,7 @@ export const de = { close: 'Schließen' }
 export const ru = { close: 'Закрыть' }
 /** Portuguese notification controls. */
 export const pt = { close: 'Fechar' }
+/** Catalan dictionary, checked against the English keys. */
+export const ca = { close: 'Tanca' }
 /** Localized notification control keys. */
 export type NotificationKey = keyof typeof en

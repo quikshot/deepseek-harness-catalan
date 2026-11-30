@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "API de transcripció de veu",
+    "description": "Proporcioneu transcripció de veu per als clients del navegador."
+  }
+}

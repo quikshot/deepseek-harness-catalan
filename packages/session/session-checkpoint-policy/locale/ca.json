@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "session-checkpoint-policy",
+    "description": "Deseu els registres de la sessió abans de les peticions al model i de les operacions d'eines que puguin tenir efectes externs."
+  }
+}

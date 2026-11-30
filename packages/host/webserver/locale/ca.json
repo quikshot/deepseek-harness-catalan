@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "webserver",
+    "description": "Registreu rutes de pàgines web i d'interfície i oferiu un servei HTTP."
+  }
+}

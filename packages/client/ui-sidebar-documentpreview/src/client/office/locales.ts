@@ -152,3 +152,22 @@ export const pt = {
   busy: 'A visualização do Office está ocupada. Tente novamente em breve.',
   changed: 'O arquivo foi alterado durante a leitura. Reabra a visualização.',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  title: 'Document d\'Office',
+  loading: 'S\'està renderitzant el document…',
+  retry: 'Torna-ho a provar',
+  viewMissingFonts: 'Tipus de lletra que falten: {count}. Fes clic per veure\'ls.',
+  missingFontsTitle: 'Tipus de lletra que falten',
+  missingFontsDescription: 'Aquests tipus de lletra no estan disponibles en aquesta previsualització. El text i la maquetació poden ser diferents dels del document original.',
+  missingFontsCount: 'Tipus de lletra: {count}',
+  closeDetails: 'Tanca els detalls dels tipus de lletra',
+  unavailable: 'Les previsualitzacions d\'Office no estan disponibles. Activa el servei de previsualització de documents a l\'ordinador que executa DeepSeek Harness.',
+  invalid: 'Aquest fitxer d\'Office no es pot previsualitzar. És possible que estigui danyat, protegit amb contrasenya o que tingui l\'extensió incorrecta.',
+  tooLarge: 'El fitxer d\'Office o el PDF convertit supera el límit de mida de la previsualització. Redueix la mida del fitxer o ajusta la configuració de la previsualització.',
+  failed: 'La conversió d\'Office no ha generat un PDF utilitzable. Comprova el fitxer i torna-ho a provar.',
+  timeout: 'S\'ha excedit el temps d\'espera de la conversió d\'Office. Torna-ho a provar.',
+  busy: 'La previsualització d\'Office està ocupada. Torna-ho a provar d\'aquí a una estona.',
+  changed: 'El fitxer ha canviat mentre es llegia. Torna a obrir la previsualització.',
+} satisfies Record<keyof typeof en, string>

@@ -179,6 +179,22 @@ export const pt = {
   'confirm.enable': 'Ativar acesso total',
 } satisfies Record<keyof typeof en, string>
 
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  'title': 'Permisos',
+  'description': 'Tria el mode de permisos per defecte per a les sessions noves',
+  'loading': 'S\'està carregant',
+  'unavailable': 'No disponible',
+  'preset.readOnly': 'Només lectura',
+  'preset.workspaceWrite': 'Escriptura a l\'espai de treball',
+  'preset.fullAccess': 'Accés complet',
+  'confirm.title': 'Voleu activar l\'accés complet?',
+  'confirm.description': 'L\'accés complet permet que les sessions noves redueixin els passos de confirmació i executin més accions directament, incloses operacions sensibles, canvis de fitxers o ordres externes. Feu-ho servir només si confieu en les tasques següents.',
+  'confirm.acknowledge': 'Entenc els riscos i vull continuar',
+  'confirm.cancel': 'Cancel·la',
+  'confirm.enable': 'Activa l\'accés complet',
+} satisfies Record<keyof typeof en, string>
+
 /** Japanese copy, checked against the English keys. */
 export const accessJa = {
   'mode': 'アクセスモード、現在: {name}',
@@ -303,4 +319,25 @@ export const accessPt = {
   'auto.confirm.description': 'Auto review é executado sem sandbox. Antes de cada chamada de ferramenta nativa e chamada interna PTC, o mesmo modelo do agente atual analisa se deve permitir isso; você aprova ou rejeita cada chamada negada. Este recurso é experimental, pode permitir ou negar ações falsamente e usa tokens adicionais.',
   'auto.confirm.acknowledge': 'Entendo esses riscos e quero continuar',
   'auto.confirm.enable': 'Ativar Auto review',
+} satisfies typeof accessEn
+
+/** Catalan dictionary, checked against the English keys. */
+export const accessCa = {
+  'mode': 'Mode d\'accés, actual: {name}',
+  'close': 'Tanca',
+  'preset.readOnly': 'Només lectura',
+  'preset.workspaceWrite': 'Escriptura a l\'espai de treball',
+  'preset.fullAccess': 'Accés complet',
+  'confirm.title': 'Voleu activar l\'accés complet?',
+  'confirm.description': 'L\'accés complet redueix els passos de confirmació i permet que l\'agent executi més accions directament, incloses operacions sensibles, canvis de fitxers o ordres externes. Feu-ho servir només si confieu en la tasca actual.',
+  'confirm.acknowledge': 'Entenc els riscos i vull continuar',
+  'confirm.cancel': 'Cancel·la',
+  'confirm.enable': 'Activa l\'accés complet',
+  'auto.label': 'Auto review',
+  'auto.badge': 'EXP',
+  'auto.description': 'S\'executa sense entorn aïllat després d\'una revisió experimental, a càrrec del mateix model, de cada crida d\'eina nativa i de cada crida interna de PTC.',
+  'auto.confirm.title': 'Voleu activar l\'Auto review (experimental)?',
+  'auto.confirm.description': 'L\'Auto review s\'executa sense entorn aïllat. Abans de cada crida d\'eina nativa i de cada crida interna de PTC, el mateix model de l\'agent actual revisa si la permet; approveu o rebutgeu cada crida que denegui. Aquesta funció és experimental, pot permetre o rebutjar accions per error i fa servir tokens addicionals.',
+  'auto.confirm.acknowledge': 'Entenc aquests riscos i vull continuar',
+  'auto.confirm.enable': 'Activa l\'Auto review',
 } satisfies typeof accessEn

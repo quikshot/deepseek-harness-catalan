@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Connexió MCP de demostració",
+    "description": "Connecteu un servidor MCP remot per posar les seves eines a disposició de l'agent.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Control d'accés remot",
+    "description": "Controleu a què poden accedir les connexions que no són del propietari i conserveu les instantànies de permisos de cada connexió."
+  }
+}

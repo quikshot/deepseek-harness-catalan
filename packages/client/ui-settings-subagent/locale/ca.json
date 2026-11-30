@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ui-settings-subagent",
+    "description": "Configureu la profunditat de delegació, el nombre d'execucions simultànies i els models opcionals."
+  }
+}

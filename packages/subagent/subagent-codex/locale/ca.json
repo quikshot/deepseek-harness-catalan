@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Subagent de Codex",
+    "description": "Delegueu una tasca a Codex amb la seva autenticació i configuració natives."
+  }
+}

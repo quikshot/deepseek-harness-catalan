@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Entorn d'execució de webhooks",
+    "description": "Creeu sessions de DSH en un espai de treball mitjançant regles de Webhook, sense esperar-ne l'acabament."
+  }
+}

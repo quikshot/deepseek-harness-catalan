@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Servei d'arbres de treball",
+    "description": "Creeu arbres de treball de Git amb nom i canvieu el directori de treball de la sessió actual."
+  }
+}

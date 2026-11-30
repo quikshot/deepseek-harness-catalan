@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "api-remotes",
+    "description": "Concentreu les capacitats del servidor que l'aplicació obre als clients."
+  }
+}

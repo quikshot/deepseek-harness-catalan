@@ -71,3 +71,11 @@ export const pt = {
   loading: 'Renderizando documento...',
   failed: 'Este documento HTML não pôde ser visualizado.',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  title: 'HTML',
+  frame: 'Previsualització del document HTML',
+  loading: 'S\'està renderitzant el document…',
+  failed: 'Aquest document HTML no s\'ha pogut previsualitzar.',
+} satisfies Record<keyof typeof en, string>

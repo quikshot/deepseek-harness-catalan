@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "plugin-inventory",
+    "description": "Oferiu un inventari només de lectura de les entrades de connectors actuals, l'estat d'activació de la configuració i l'estat d'execució."
+  }
+}

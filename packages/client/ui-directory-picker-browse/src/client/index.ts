@@ -155,6 +155,21 @@ export function apply(ctx: ClientContext): void {
         'browser.truncated': 'Há pastas demais; apenas o início é exibido.',
         'browser.showHidden': 'Mostrar arquivos ocultos',
       }],
+      ['ca', {
+        'browser.title': 'Selecciona el directori de l\'espai de treball',
+        'browser.home': 'Carpeta personal',
+        'browser.newFolder': 'Nova carpeta',
+        'browser.folderName': 'Nom de la carpeta',
+        'browser.createIn': 'Nova carpeta a «{name}»',
+        'browser.untitledFolder': 'Carpeta sense títol',
+        'browser.create': 'Crea',
+        'browser.cancel': 'Cancel·la',
+        'browser.open': 'Obre',
+        'browser.editPath': 'Edita el camí',
+        'browser.loading': 'S\'està carregant…',
+        'browser.truncated': 'Hi ha massa carpetes; només se\'n mostra la part inicial.',
+        'browser.showHidden': 'Mostra els fitxers ocults',
+      }],
     ]
     try {
       for (const [locale, dict] of dictionaries) disposers.push(ctx.locale.register(LOCALE_NS, locale, dict))

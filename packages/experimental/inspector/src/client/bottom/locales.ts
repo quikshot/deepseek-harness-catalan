@@ -76,3 +76,12 @@ export const pt = {
   resize: 'Redimensionar painel do inspetor NodeJS',
   frameTitle: 'NodeJS inspetor',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  title: 'Inspector del NodeJS',
+  toggle: 'Commuta l\'inspector del NodeJS',
+  close: 'Replega',
+  resize: 'Redimensiona el panell de l\'inspector del NodeJS',
+  frameTitle: 'Inspector del NodeJS',
+} satisfies Record<keyof typeof en, string>

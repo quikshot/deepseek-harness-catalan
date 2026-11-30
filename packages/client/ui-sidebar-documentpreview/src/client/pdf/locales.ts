@@ -1,4 +1,4 @@
-import { zoomEn, zoomJa, zoomEs, zoomFr, zoomDe, zoomRu, zoomPt, zoomZh } from '../zoom/locales.ts'
+import { zoomEn, zoomJa, zoomEs, zoomFr, zoomDe, zoomRu, zoomPt, zoomCa, zoomZh } from '../zoom/locales.ts'
 
 /** Copy owned by the PDF renderer. */
 export const zh = {
@@ -120,4 +120,18 @@ export const pt = {
   workerFailed: 'O processo de renderização do PDF não pôde continuar. Por favor, tente novamente.',
   unsupported: 'A visualização do PDF requer o conteúdo completo do arquivo.',
   retry: 'Tentar novamente',
+} satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  ...zoomCa,
+  title: 'PDF',
+  pageImage: 'Pàgina {page} del PDF',
+  loading: 'S\'està renderitzant el document…',
+  rendering: 'S\'està renderitzant la pàgina…',
+  failed: 'No es pot mostrar el PDF: {message}',
+  password: 'Aquest PDF requereix una contrasenya; les previsualitzacions protegides amb contrasenya no són compatibles.',
+  workerFailed: 'El procés de renderització del PDF no ha pogut continuar. Torna-ho a provar.',
+  unsupported: 'La previsualització del PDF requereix el contingut complet del fitxer.',
+  retry: 'Torna-ho a provar',
 } satisfies Record<keyof typeof en, string>

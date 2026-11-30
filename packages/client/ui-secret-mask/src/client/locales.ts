@@ -62,3 +62,9 @@ export const pt = {
   'secret.reveal': 'Mostrar segredo',
   'secret.hide': 'Ocultar segredo',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  'secret.reveal': 'Mostra el secret',
+  'secret.hide': 'Amaga el secret',
+} satisfies Record<keyof typeof en, string>

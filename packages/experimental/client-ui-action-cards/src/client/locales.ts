@@ -80,3 +80,13 @@ export const pt: Record<ActionCardKey, string> = {
   'row.title': 'Cartão de ação', 'row.preparing': 'Preparando um cartão', 'row.running': 'Propondo',
   'row.ok': 'Proposto', 'row.error': 'Não exibido', 'row.stopped': 'Interrompido', 'row.inspect': 'Inspecionar chamada',
 }
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca: Record<ActionCardKey, string> = {
+  expandBrief: 'Mostra\'n més', collapseBrief: 'Mostra\'n menys',
+  dismiss: 'Ara no', dismissed: 'Descartat', replaced: 'Substituït',
+  unavailable: 'Aquesta acció no està disponible. Comproveu el connector a Connectors.',
+  transport: 'No s\'ha pogut confirmar el resultat. Reconnecteu-vos i comproveu la targeta abans de tornar-ho a provar.',
+  'row.title': 'Targeta d\'acció', 'row.preparing': 'S\'està preparant una targeta…', 'row.running': 'S\'està proposant…',
+  'row.ok': 'Proposat', 'row.error': 'No mostrat', 'row.stopped': 'Interromput', 'row.inspect': 'Inspecciona la crida',
+}

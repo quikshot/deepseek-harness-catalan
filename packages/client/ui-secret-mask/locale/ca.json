@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ui-secret-mask",
+    "description": "Emmascareu les claus, els tokens i les contrasenyes reconeguts als missatges enviats."
+  }
+}

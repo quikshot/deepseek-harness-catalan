@@ -177,3 +177,21 @@ export const pt = {
   saveFailed: 'A implantação não aceitou esses valores; eles foram deixados para você corrigir.', save: 'Salvar', saving: 'Salvando…',
   copy: 'Copiar', copied: 'Copiado', codeTitle: 'Bloco de código', wrap: 'Quebrar linhas', unwrap: 'Desembrulhar linhas', footnotes: 'Notas de rodapé',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  provider: 'Servei de traducció', google: 'Google', bing: 'Bing',
+  deepseekAccount: 'DeepSeek Flash — compte (de pagament)', deepseekOfficial: 'DeepSeek Flash — API oficial (de pagament)',
+  providerUnavailableOption: '{provider} — no disponible',
+  providerUnavailable: 'Aquest proveïdor no està disponible. Configureu el vostre compte de DeepSeek o el proveïdor de l\'API oficial, o trieu un servei disponible.',
+  paidNotice: 'Cada fragment sense memòria cau envia una sol·licitud pagada a part a DeepSeek Flash mitjançant el compte seleccionat o les credencials de l\'API oficial. En tornar a obrir el raonament es reutilitzen els resultats desats; canviar el proveïdor, l\'idioma, el text d\'origen o els paràmetres de la sol·licitud pot enviar una sol·licitud pagada nova.',
+  anonymousNotice: 'El Bing i el Google no necessiten cap inici de sessió de traducció ni cap clau de l\'API. Els seus punts d\'accés anònims poden rebutjar o limitar les sol·licituds.', targetLanguage: 'Idioma de destí',
+  targetLanguageHint: 'auto segueix l\'idioma de la interfície; els codis d\'idioma com ara zh, en i ja també funcionen.',
+  privacy: 'El raonament desplegat s\'envia al servei seleccionat. Pot contenir codi privat o detalls de la conversa.',
+  translation: 'Mostra la traducció', original: 'Mostra l\'original', retry: 'Torna-ho a provar', failed: 'No s\'ha pogut traduir. Es mostra l\'original.',
+  translating: 'S\'està traduint el raonament…', invalidProvider: 'Trieu un servei de traducció.', invalidLanguage: 'Introduïu auto o un codi d\'idioma, com ara zh, en o ja.',
+  overridden: 'Substituït', reset: 'Restableix el valor per defecte',
+  unavailable: 'Les preferències de traducció no estan disponibles.', readOnly: 'Aquest desplegament desa els paràmetres només de lectura.',
+  saveFailed: 'El desplegament no ha acceptat aquests valors; s\'han mantingut aquí perquè els corregiu.', save: 'Desa', saving: 'S\'està desant…',
+  copy: 'Copia', copied: 'Copiat', codeTitle: 'Bloct de codi', wrap: 'Ajusta les línies', unwrap: 'Desajusta les línies', footnotes: 'Notes al peu',
+} satisfies Record<keyof typeof en, string>

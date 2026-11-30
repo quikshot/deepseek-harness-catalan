@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "web-fetch-http",
+    "description": "Legiu el contingut de les pàgines web HTTP o HTTPS que no requereixin inici de sessió."
+  }
+}

@@ -110,3 +110,15 @@ export const pt = {
   charts: 'gráficos', images: 'imagens', shapes: 'formas', conditionalFormatting: 'formatação condicional', featureSeparator: ', ',
   retry: 'Tentar novamente',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  title: 'Full de càlcul', language: 'en', loading: 'S\'està renderitzant el document…',
+  invalid: 'Aquest full de càlcul no s\'ha pogut obrir. Verifiqueu el format, el contingut o la protecció amb contrasenya.',
+  tooLarge: 'Aquest full de treball supera el límit de mida de la previsualització.', timeout: 'S\'ha excedit el temps d\'espera en obrir aquest full de treball. Proveu un fitxer més petit.',
+  encoding: 'Aquesta codificació de text no s\'ha pogut llegir. Deseu el fitxer com a UTF-8 o UTF-16 amb BOM i torneu-ho a provar.',
+  formulaWarning: 'Aquest full de treball conté fórmules. Els resultats mostrats poden no aparèixer o ser inexactes.',
+  unsupportedNotice: 'Aquesta previsualització no és compatible amb {features} en aquest full de treball. Obriu-lo en una aplicació del sistema per gaudir de l\'experiència completa.',
+  charts: 'gràfics', images: 'imatges', shapes: 'formes', conditionalFormatting: 'format condicional', featureSeparator: ', ',
+  retry: 'Torna-ho a provar',
+} satisfies Record<keyof typeof en, string>

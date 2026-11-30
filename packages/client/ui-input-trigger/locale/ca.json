@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ui-input-trigger",
+    "description": "Detecteu els caràcters / i @ a l'entrada, i mostreu i seleccioneu les candidates corresponents."
+  }
+}

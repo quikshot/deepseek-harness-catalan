@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Emmagatzematge SQLite",
+    "description": "Emmagatzemeu les dades clau-valor del DSH a SQLite."
+  }
+}

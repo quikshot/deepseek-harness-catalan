@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Recomanacions personalitzades",
+    "description": "Mostreu targetes de recomanació a sota de la resposta segons el que voleu del DSH: quan vulgueu una pàgina o una eina petita que pugueu conservar, proposa una pàgina personalitzada nova que es construeix en segon pla en fer clic a «Crea»; quan pregunteu com fer alguna cosa en aquesta aplicació o dieu que hi falta una capacitat, recomana el connector integrat que la proporciona, que s'activa en fer clic a «Activa».",
+    "detail": "docs/DETAIL.md"
+  }
+}

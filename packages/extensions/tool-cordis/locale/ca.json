@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "tool-cordis",
+    "description": "Permeteu que la IA consulti les API disponibles al servidor i al navegador abans de desenvolupar un connector."
+  }
+}

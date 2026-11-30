@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Servidor estàtic de la interfície web",
+    "description": "Serviu la pàgina d'entrada i els fitxers estàtics de l'aplicació web, rebutgeu els camins que són fora del seu directori i responeu amb un 404 per als recursos que falten."
+  }
+}

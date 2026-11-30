@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "product-analytics",
+    "description": "Repleu els esdeveniments d'interacció concrets de l'escriptori i envieu-los al servei d'estadístiques del producte."
+  }
+}

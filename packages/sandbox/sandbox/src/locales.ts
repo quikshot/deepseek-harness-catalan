@@ -40,6 +40,11 @@ export const pt = {
   escalation: (mode: string, justification: string): string => `Permitir esta operação com permissões ${mode}: ${justification}`,
 } satisfies typeof en
 
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  escalation: (mode: string, justification: string): string => `Permeteu aquesta operació amb els permisos ${mode}: ${justification}`,
+} satisfies typeof en
+
 /**
  * Build translations for the existing Client localized-text resolver.
  * @param mode - requested sandbox mode.

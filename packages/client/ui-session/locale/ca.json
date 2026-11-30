@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ui-session",
+    "description": "Connecteu els controls i l'estat de la sessió als components d'interfície de React."
+  }
+}

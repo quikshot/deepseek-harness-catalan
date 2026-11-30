@@ -147,3 +147,21 @@ export const pt = {
   'dialog.close': 'Fechar',
   'dialog.commandFailed': 'Não foi possível iniciar a exportação da sessão.',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca: Record<keyof typeof en, string> = {
+  'menu.copyMarkdown': 'Copia la sessió com a Markdown',
+  'menu.download': 'Baixa el registre de la sessió',
+  'menu.feedback': 'Comentaris',
+  'toast.copied': 'S\'ha copiat la sessió com a Markdown.',
+  'toast.preparationFailed': 'No s\'ha pogut llegir la sessió per a copiar-la. Torna-ho a provar.',
+  'toast.clipboardFailed': 'No s\'ha pogut escriure al porta-retalls. Comproveu els permisos del porta-retalls i torneu-ho a provar.',
+  'dialog.session': 'Sessió: {sessionId}',
+  'dialog.preparingTitle': 'S\'està exportant la sessió',
+  'dialog.preparingDescription': 'S\'està preparant un ZIP que conté la sessió seleccionada, les subsessions i els adjunts.',
+  'dialog.successTitle': 'La baixada de la sessió ha començat',
+  'dialog.successDescription': 'El navegador està baixant el ZIP de la sessió.',
+  'dialog.errorTitle': 'No s\'ha pogut exportar la sessió',
+  'dialog.close': 'Tanca',
+  'dialog.commandFailed': 'No s\'ha pogut començar l\'exportació de la sessió.',
+} satisfies Record<keyof typeof en, string>

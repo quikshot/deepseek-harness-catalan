@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ui-settings-session-log",
+    "description": "Establiu si cal penjar els registres de la sessió amb les peticions a l'API de models oficials de DeepSeek."
+  }
+}

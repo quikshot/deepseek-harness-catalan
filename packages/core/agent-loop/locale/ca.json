@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "agent-loop",
+    "description": "Coordeneu les peticions al model, les crides d'eina i els passos següents per a fer avançar la tasca de l'agent."
+  }
+}

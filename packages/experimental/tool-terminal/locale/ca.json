@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Eines de terminals persistents",
+    "description": "Oferiu sis eines PTY persistents amb propietat de sessió aïllada i integració de tasques en segon pla."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Ús del navegador (Playwright)",
+    "description": "Permeteu al model navegar i operar pàgines web mitjançant Playwright MCP en un Chromium iniciat."
+  }
+}

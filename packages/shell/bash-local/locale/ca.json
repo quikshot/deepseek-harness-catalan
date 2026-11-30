@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Execució local de Bash",
+    "description": "Executeu comandes de Bash en subprocessos locals."
+  }
+}

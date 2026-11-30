@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "llm-pi-ai",
+    "description": "Proporcioneu l'adaptació de models DeepSeek per al DeepSeek Harness mitjançant pi-ai, com a implementació de validació de disseny de dsh-llm-deepseek."
+  }
+}

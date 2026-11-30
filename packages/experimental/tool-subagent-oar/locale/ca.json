@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Eina de subagents OAR",
+    "description": "Trieu un agent extern configurat per a cada tasca independent."
+  }
+}

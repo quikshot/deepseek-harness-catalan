@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Perfil SDK",
+    "description": "Oferiu JSON-RPC sobre l'entrada i la sortida estàndard i gestioneu el cicle de vida dels processos sobre dsh-base."
+  }
+}

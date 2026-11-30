@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "web-deepseek-api",
+    "description": "Cerqueu al web amb la DeepSeek Search API i extreieu el text de les pàgines amb la Fetch API."
+  }
+}

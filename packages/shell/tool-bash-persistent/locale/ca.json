@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "tool-bash-persistent",
+    "description": "Permeteu que la IA executi comandes de manera continuada en sessions de Bash que conserven l'estat."
+  }
+}

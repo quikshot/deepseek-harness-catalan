@@ -114,3 +114,17 @@ export const pt = {
   'panels.more': 'Mais',
   'version.copied': 'Versão copiada',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  'panels.unpinTooltip': 'Desfixa de la barra lateral esquerra',
+  'panels.unpin': 'Desfixa {name} de la barra lateral',
+  'session.new': 'Nova sessió',
+  'session.new.label': 'Nova sessió',
+  'toggle.open': 'Obre la barra lateral',
+  'toggle.collapse': 'Replega la barra lateral',
+  'panels.label': 'Panells globals',
+  'navigation.label': 'Navegació',
+  'panels.more': 'Més',
+  'version.copied': 'Versió copiada',
+} satisfies Record<keyof typeof en, string>

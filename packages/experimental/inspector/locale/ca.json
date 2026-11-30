@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Inspector del NodeJS",
+    "description": "Premeu Ctrl/Cmd+Maj+. per obrir Chrome DevTools al panell inferior per al desenvolupament i la depuració."
+  }
+}

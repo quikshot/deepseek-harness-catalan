@@ -2,7 +2,7 @@
  * `schedule.catalog` namespace dictionaries: the Session header catalog and the
  * Sidebar row mark with its hover-card task section.
  */
-import { frequencyEn, frequencyJa, frequencyEs, frequencyFr, frequencyDe, frequencyRu, frequencyPt, frequencyZh } from './frequency-locales.ts'
+import { frequencyEn, frequencyCa, frequencyJa, frequencyEs, frequencyFr, frequencyDe, frequencyRu, frequencyPt, frequencyZh } from './frequency-locales.ts'
 
 /** Dictionary namespace owned by this plugin. */
 export const NS = 'schedule.catalog'
@@ -176,4 +176,25 @@ export const pt = {
   ...frequencyPt,
   'mark.aria': '{count} tarefas de automação',
   'hover.more': '{count} mais',
+} satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  'trigger.label': 'Tasques d\'automatització',
+  'list.loading': 'S\'estan carregant les tasques d\'automatització…',
+  'list.error': 'No s\'han pogut carregar les tasques d\'automatització.',
+  'list.retry': 'Torna-ho a provar',
+  'delete.action': 'Suprimeix',
+  'delete.pending': 'S\'estan suprimint…',
+  'delete.label': 'Suprimeix la tasca d\'automatització: {title}',
+  'list.open': 'Obre els detalls de la tasca d\'automatització: {title}',
+  'trigger.one': '{count} tasca d\'automatització',
+  'trigger.other': '{count} tasques d\'automatització',
+  'list.aria': 'Tasques d\'automatització activades',
+  'list.nextRun': 'Propera execució',
+  'frequency.once': 'Una vegada',
+  'frequency.every': 'Cada {value} {unit}',
+  ...frequencyCa,
+  'mark.aria': '{count} tasques d\'automatització',
+  'hover.more': '{count} més',
 } satisfies Record<keyof typeof en, string>

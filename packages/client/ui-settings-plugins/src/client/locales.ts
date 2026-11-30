@@ -74,3 +74,12 @@ export const pt = {
   tabs: 'Visualizações de plug-in',
   empty: 'Esta implantação não expõe visualizações de plug-ins.',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  nav: 'Connectors integrats',
+  title: 'Connectors integrats',
+  intro: 'Inspecioneu els connectors que inclou aquest desplegament.',
+  tabs: 'Vistes de connectors',
+  empty: 'Aquest desplegament no exposa cap vista de connector.',
+} satisfies Record<keyof typeof en, string>

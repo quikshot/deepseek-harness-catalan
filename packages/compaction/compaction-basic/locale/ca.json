@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "compaction-basic",
+    "description": "Resumiu el contingut de l'historial amb el model quan el context assoleixi el llindar."
+  }
+}

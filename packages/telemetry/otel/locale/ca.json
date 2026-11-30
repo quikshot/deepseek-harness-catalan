@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "otel",
+    "description": "Proporcioneu un canal independent d'enviament de dades per als esdeveniments del producte i els registres de sessió."
+  }
+}

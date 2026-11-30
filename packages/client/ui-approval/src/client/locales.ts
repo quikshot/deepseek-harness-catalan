@@ -90,3 +90,14 @@ export const pt = {
   allowOnce: 'Permitir uma vez',
   allowAlways: 'Sempre permitir',
 } satisfies Record<keyof typeof en, string>
+
+/** Catalan dictionary, checked against the English keys. */
+export const ca = {
+  waiting: 'En espera d\'aprovació',
+  'detail.aria': 'Detalls de l\'aprovació',
+  escalation: 'L\'eina {toolName} demana execució privilegiada',
+  reject: 'Rebutja',
+  allow: 'Permet',
+  allowOnce: 'Permet una vegada',
+  allowAlways: 'Permet sempre',
+} satisfies Record<keyof typeof en, string>

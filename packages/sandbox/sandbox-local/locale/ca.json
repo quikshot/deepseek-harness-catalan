@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "sandbox-local",
+    "description": "Oferiu aïllament de processos segons el sistema operatiu i limiteu l'abast d'accés de les comandes."
+  }
+}

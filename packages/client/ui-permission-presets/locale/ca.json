@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ui-permission-presets",
+    "description": "Establiu els permisos per defecte de les sessions noves i canvieu el mode de permisos de la sessió actual."
+  }
+}

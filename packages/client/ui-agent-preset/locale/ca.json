@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ui-agent-preset",
+    "description": "Seleccioneu la configuració predefinida de l'agent per a la sessió actual i per a sessions noves, i editeu els connectors que utilitza."
+  }
+}

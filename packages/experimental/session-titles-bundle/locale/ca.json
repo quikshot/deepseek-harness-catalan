@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Títols que segueixen la conversa",
+    "description": "Escriviu el títol d'una sessió a partir de tots els missatges que hi envieu i actualitzeu-lo quan la tasca principal canviï, en lloc de fer-ho només amb el primer missatge.",
+    "detail": "docs/DETAIL.md"
+  }
+}

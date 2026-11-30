@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Entorn d'execució de Python PTC",
+    "description": "Executeu codi de crides d'eina programàtiques en subprocessos CPython."
+  }
+}
