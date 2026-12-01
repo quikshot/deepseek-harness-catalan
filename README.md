@@ -1,8 +1,6 @@
 # DeepSeek Harness
 
-English | [中文](README.zh.md)
-
-Also available in [Català](README.ca.md).
+English | [中文](README.zh.md) | [Català](README.ca.md).
 
 DeepSeek Harness (`dsh`) is an open-source agent harness developed by [DeepSeek AI](https://deepseek.com).
 
