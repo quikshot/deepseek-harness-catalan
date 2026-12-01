@@ -2,6 +2,6 @@
   "meta": {
     "title": "Computer Use",
     "description": "Actualment és compatible amb macOS; el suport per a Windows és en desenvolupament. Carregueu la funció Computer Use per a sessions PTC existents i noves. Canvieu al mode PTC i concediu els permisos d'Accessibilitat i d'Enregistrament de pantalla per fer-lo servir.",
-    "detail": "docs/DETAIL.md"
+    "detail": "docs/DETAIL.ca.md"
   }
 }

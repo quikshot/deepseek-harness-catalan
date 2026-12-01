@@ -2,6 +2,6 @@
   "meta": {
     "title": "Terminals persistents",
     "description": "Proveïu l'agent de terminals que s'obren com a pestanyes a la barra lateral, que podeu observar i prendre'n el control escrivint-hi. Els processos segueixen en execució entre crides d'eina, així que pot iniciar un servidor de desenvolupament o un REPL i tornar més tard a llegir la sortida; també pot llegir els terminals que obriu vosaltres mateixos.",
-    "detail": "docs/DETAIL.md"
+    "detail": "docs/DETAIL.ca.md"
   }
 }

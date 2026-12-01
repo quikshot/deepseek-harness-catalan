@@ -2,6 +2,6 @@
   "meta": {
     "title": "Entrada de veu",
     "description": "Transcriviu les gravacions localment amb SenseVoice; per al primer ús cal instal·lar les dependències.",
-    "detail": "docs/DETAIL.md"
+    "detail": "docs/DETAIL.ca.md"
   }
 }

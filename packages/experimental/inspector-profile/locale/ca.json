@@ -2,6 +2,6 @@
   "meta": {
     "title": "Eines de desenvolupament",
     "description": "Per a la resolució de problemes: vegeu què ha registrat el DSH sobre una sessió al «Registre de la sessió», inspeccioneu les estadístiques per torn i per pas a la pestanya «Estadístiques» i depureu el rerefons del DSH amb Chrome DevTools.",
-    "detail": "docs/DETAIL.md"
+    "detail": "docs/DETAIL.ca.md"
   }
 }

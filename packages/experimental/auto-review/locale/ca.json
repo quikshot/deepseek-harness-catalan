@@ -2,6 +2,6 @@
   "meta": {
     "title": "Revisió d'autorització automàtica",
     "description": "Afegiu un mode d'accés «Auto review»: abans de cada crida d'eina, un model la comprova respecte al que heu demanat, executa de seguida les crides permeses i reté les denegades per a la vostra aprovació.",
-    "detail": "docs/DETAIL.md"
+    "detail": "docs/DETAIL.ca.md"
   }
 }

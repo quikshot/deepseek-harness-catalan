@@ -2,6 +2,6 @@
   "meta": {
     "title": "Bucles ralph",
     "description": "Demaneu un bucle ralph amb un objectiu, i l'agent hi inicia un agent nou ronda rere ronda fins que l'objectiu s'assoleix, es reporta un bloqueig o s'assoleix el límit de rondes.",
-    "detail": "docs/DETAIL.md"
+    "detail": "docs/DETAIL.ca.md"
   }
 }
