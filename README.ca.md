@@ -4,7 +4,7 @@
 
 DeepSeek Harness (`dsh`) és un *harness* d'agents de codi obert desenvolupat per [DeepSeek AI](https://deepseek.com).
 
-S'assenta sobre una arquitectura **tot és un connector** i l'alimenta [Cordis](https://github.com/cordiverse/cordis), el disseny del qual es descriu a [_A Programming Paradigm for Spatiotemporal Composability_](https://arxiv.org/abs/2608.25512).
+Es basa en una arquitectura **tot és un connector** i l'alimenta [Cordis](https://github.com/cordiverse/cordis), el disseny del qual es descriu a [_A Programming Paradigm for Spatiotemporal Composability_](https://arxiv.org/abs/2608.25512).
 
 Documentació: [https://deepseek-harness.github.io/deepseek-harness/](https://deepseek-harness.github.io/deepseek-harness/)
 
